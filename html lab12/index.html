@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Demonstrating Fieldseta with Tables</h1>
+    <p>This example shows how fieldsets can be used to group related tables and form elements.</p>
+    <form>
+        <fieldset>
+            <legend>
+                Personal Information
+            </legend>
+            <table border="1">
+                <tr>
+                    <th colspan="2">Contact Deatails</th>
+                </tr>
+                <tr>
+                <td>First name</td>
+                <td><input type="text"></input></td>
+                </tr>
+                <tr>
+                    <td>Last name</td>
+                    <td><input type="text"></input></td>
+                </tr>
+                 <tr>
+                    <td>Email:</td>
+                    <td><input type="email" name="dtl" pattern="[a-zA-Z]+@[a-zA-Z]+\.[a-zA-Z]{2,}" ></input></td>
+                </tr>
+                <tr>
+                    <td>Phone no:</td>
+                    <td><input type="number" pattern="[0-9]{10,}"></input></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+    <form>
+        <fieldset>
+            <legend>Address information</legend>
+            <table border="1">
+                <tr>
+                    <th colspan="2">Mailing Address</th>
+                </tr>
+                <tr>
+                    <td><address>Street:</address></td>
+                    <td><input type="address" name="mail"> </td>
+                </tr>
+                <tr>
+                    <td><address>City:</address></td>
+                    <td><input type="text" name="mail"> </td>
+                </tr>
+                <tr>
+                    <td><address>State:</address></td>
+                    <td><input type="text" name="mail"> </td>
+                </tr>
+                <tr>
+                    <td><address>Postal code:</address></td>
+                    <td><input type="number" name="mail"> </td>
+                </tr>
+                <tr>
+                    <td><address>Country:</address></td>
+                    <td><input type="text" name="mail"> </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+    <form>
+        <fieldset>
+            <legend>Employment History</legend><br>
+            <p> Please list your last two employees:</p><br>
+            <table border="1">
+            <tr>
+                <th colspan="2">Most Recent Employer</th>
+            </tr>
+            <tr>
+                <td>Company name</td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>Position</td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>Years employed</td>
+                <td><input type="number"></td>
+            </tr>
+            </table><br>
+            <table border="1">
+            <tr>
+                <th colspan="2">Previous Employer</th>
+            </tr>
+            <tr>
+                <td>Company name</td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>Position</td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>Years employed</td>
+                <td><input type="number"></td>
+            </tr>
+            </table>
+        </fieldset>
+    </form>
+    <form>
+        <fieldset>
+            <legend>Submit application</legend>
+            <table border="1">
+                <tr>
+                    <td><input type="checkbox">I certify that all information provided is correct.</td>
+                    
+                </tr>
+                 <tr>
+                    <th><button>Submit application</button><button>Clear form</button>  </th>
+                    
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+    <h1>HTML input fields demonstration</h1>
+    <p>tgis page demonstrates various HTML input fields without using a form element.</p>
+     <fieldset>
+        <legend>Text Input Types</legend>
+        <b>Basic text input</b><br><br>
+        <label for="1">Text input:</label>
+        <input type="text" placeholder="enter some text" name="txt" id="1"><br><br>
+        <b>Password input</b><br><br>
+         <label for="2">Password input:</label>
+        <input type="password" placeholder="enter password" name="txt" id="2"><br><br>
+        <b>Email input</b><br><br>
+         <label for="3">Email input:</label>
+        <input type="email" placeholder="example@domain.com" name="txt" id="3" pattern="[a-zA-Z]+@[a-zA-Z]\.[a-z]{3,}"><br><br>
+        <b>URL input</b><br><br>
+         <label for="4">URL input:</label>
+        <input type="url" placeholder="https//example.com" name="txt" id="4"><br><br>
+        
+        
+
+     </fieldset>
+     <fieldset><legend>Numeric Input types</legend>
+        <b>Number Input</b><br><br>
+         <label for="5">Number input:</label>
+        <input type="number" value="50" name="txt" id="5"><br><br>
+          <b>Range Input</b><br><br>
+         <label for="6">Range slider:</label>
+        <input type="range" value="50" name="txt" id="6"><br><br>
+
+    </fieldset>
+    <fieldset>
+        <legend>Date and Time Input Types</legend>
+         <b>Date Input</b><br><br>
+         <label for="7">Number input:</label>
+        <input type="date" name="txt" id="7"><br><br>
+        <b>Time Input</b><br><br>
+         <label for="8">Number input:</label>
+        <input type="time" name="txt" id="8"><br><br>
+        <b>Date time local Input</b><br><br>
+         <label for="8">Number input:</label>
+        <input type="datetime-local" name="txt" id="8"><br><br>
+        <b>Month Input</b><br><br>
+         <label for="9">Month input:</label>
+        <input type="month" name="txt" id="9"><br><br><b>Date Input</b><br><br>
+         <label for="10">Week input:</label>
+        <input type="week" name="txt" id="10"><br><br>
+
+    </fieldset>
+    <fieldset>
+        <legend>Selection Input Types</legend><br>
+        <b>Checkbox inputs:</b><br>
+        <input type="checkbox">Reading <br>
+        <input type="checkbox">sports <br>
+        <input type="checkbox">music <br>
+        <b>radio inputs:</b><br>
+        <label for="13">
+        <input type="radio" required id="13">Reading </label><br>
+        <label for="14">
+        <input type="radio" required id="14">sports </label><br>
+        <label for="15">
+        <input type="radio" required id="15">music</label><br>
+        <label for="16">colour picker</label>
+        <input type="color" name="cl" value="blue">
+    </fieldset>
+   
+</body>
+</html>

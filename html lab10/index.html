@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>HTML Forms Demonstration</h1> 
+   <h3><ol><li>Contact Form</li></ol></h3>
+   <form>
+    <fieldset>
+        <legend>Personal information</legend>
+        <label for="100">Full name:</label>
+        <input type="text" placeholder="John Doe" name="fn" id="100">
+        <br><br>
+        <label for="101">Email Address:</label>
+        <input type="email" placeholder="Example@domain.com" name="ea" id="101">
+        <br><br>
+        <label for="102"> Phone Number:</label>
+        <input type="number" placeholder="Phone no" name="pn" id="102">
+        <br><br>
+        <label for="103">Your Message</label><br>
+        <textarea name="feedback" id="103" rows="3" cols="30"></textarea>
+        <br><br>
+        <label for="104">
+            <input type="checkbox" name="subscribe" value="Subscribe to our newsletter" id="104">Subscribe to our newsletter
+        </label>
+        <br><br>
+        <button>Submit</button>
+        <button>Char Form</button>
+    </fieldset>
+   </form>
+   <br>
+    <h3><ol start="2"><li>User Registration Form</li></ol></h3>
+    <fieldset>
+        <legend>Create Account</legend>
+        <label for="105">Username:</label>
+        <input type="text" name="username" id="105">
+        <br><br>
+        <label for="106">Password:</label>
+        <input type="password" name="pw" id="106">
+        <br><br>
+        <label for="107">Confirm Password:</label>
+        <input type="password" name="cpw" id="107">
+        <br><br>
+        <label for="108">Date of Birth:</label>
+        <input type="date" name="dob" id="108">
+        <br><br>
+        <label>Gender:</label><br>
+        <label for="109">
+        <input type="radio" name="gender" value="male" id="109">Male
+        </label><br>
+         <label for="110">
+        <input type="radio" name="gender" value="female" id="110">Female
+        </label>
+        <br>
+         <label for="111">
+        <input type="radio" name="gender" value="other" id="111">Other
+        </label>
+        <br><br>
+        <label for="112">Country:</label>
+        <select name="country" id="112">
+            <optgroup label="select country">
+            <option value="india">india</option>
+            <option value="usa">usa</option>
+            </optgroup>
+
+        </select>
+        <br><br>
+        <input type="checkbox" name="t&c" value="I agree to the terms & conditions" id="113">
+         <label for="113">I agree to the <a href="/html lab9">Terms & Conditions</a></label>
+         <br><br>
+         <button>Register</button>
+    </fieldset>
+
+    <h3><ol start="3"><li>Customer Feedback Survey</li></ol></h3>
+
+    <form>
+        <fieldset>
+            <legend>Survey Information</legend><br>
+            <label for="114">How satisfied are you with our service ?</label><br>
+            <input type="range" label="">
+            <br><br>
+            <label>Which products have you used ?(select all that apply)</label><br>
+            
+            <input type="checkbox" name="product" value="Product A" id="115">
+            <label for="115">Product A</label><br>
+            <input type="checkbox" name="product" value="Product B" id="116">
+            <label for="116">Product B</label><br>
+            <input type="checkbox" name="product" value="Product C" id="117">
+            <label for="117">Product C</label><br>
+            <input type="checkbox" name="product" value="Product D" id="118">
+            <label for="118">Product D</label>
+              <br><br>
+            <label>How often do you use our services?</label><br>
+            <select name="use time" id="119">
+                <option value="everyday">everyday</option>
+                <option value="sometimes">sometimes</option>
+            </select>
+            <br><br>
+            <label for="120">Do you have any suggestions for improvement?</label><br>
+            <textarea name="suggestions" id="120" rows="3" cols="50"></textarea>
+            <br><br>
+            <label>How likely are you to reccommend us?</label><br>
+            <input type="radio" name="vl" value="very likely" id="121">
+            <label for="121">Very likely</label><br>
+            <input type="radio" name="vl" value="likely" id="122">
+            <label for="122">Likely</label><br>
+            <input type="radio" name="vl" value="neutral" id="123">
+            <label for="123">Neutral</label><br>
+            <input type="radio" name="vl" value="unlikely" id="123">
+            <label for="123">Unlikely</label><br>
+            <input type="radio" name="vl" value="very unlikely" id="124">
+            <label for="124">Very unlikely</label>
+            <br><br>
+            <button>Submit Survey</button>
+
+
+
+        </fieldset>
+    </form>
+
+</body>
+</html>

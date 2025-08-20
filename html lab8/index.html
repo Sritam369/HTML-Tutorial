@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Demonstrations of basic HTML Tables</h1>
+    <table>
+        <caption>Generic data table</caption>
+        <thead>
+            <tr>
+                <th>Header 1</th>
+                <th>Header 2</th>
+                <th>Header 3</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>row1,cell1</td>
+                <td>row1,cell2</td>
+                <td>row1,cell3</td>
+                
+            </tr>
+            <tr>
+                <td>row2,cell1</td>
+                <td>row2,cell2</td>
+                <td>row3,cell3</td>
+                
+            </tr>
+            <tr>
+                <td>row3,cell1</td>
+                <td>row3,cell2</td>
+                <td>row3,cell3</td>
+                
+            </tr>
+            <tr>
+                <td>row4,cell1</td>
+                <td>row4,cell2</td>
+                <td>row4,cell3</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Employee data table</h3>
+    <table>
+        <thead>
+            <tr>
+            <th>Employee ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Salary</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>EMP001</td>
+                <td>Alice Smith</td>
+                <td>HR</td>
+                <td>55000</td>
+            </tr>
+             <tr>
+                <td>EMP002</td>
+                <td>Alice </td>
+                <td>engineer</td>
+                <td>65000</td>
+            </tr>
+             <tr>
+                <td>EMP003</td>
+                <td>Smith</td>
+                <td>developer</td>
+                <td>80000</td>
+            </tr>
+        </tbody>
+    </table>
+    <h3>Weekly timetable table</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>9:00 am</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>History</td>
+                <td>Art</td>
+            </tr>
+            <tr>
+                <td>10:00 am</td>
+                <td>English</td>
+                <td>Math</td>
+                <td>English</td>
+                <td>Science</td>
+                <td>Music</td>
+            </tr>
+            <tr>
+                <td>11:00 am</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>History</td>
+                <td>Art</td>
+            </tr>
+            <tr>
+                <td>11:30 am</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>History</td>
+                <td>Art</td>
+            </tr>
+        </tbody>
+    </table>
+    <h1>Tables with border attributes</h1>
+    <h3>Weekly timetable table</h3>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>9:00 am</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>History</td>
+                <td>Art</td>
+            </tr>
+            <tr>
+                <td>10:00 am</td>
+                <td>English</td>
+                <td>Math</td>
+                <td>English</td>
+                <td>Science</td>
+                <td>Music</td>
+            </tr>
+            <tr>
+                <td>11:00 am</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>History</td>
+                <td>Art</td>
+            </tr>
+            <tr>
+                <td>11:30 am</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>History</td>
+                <td>Art</td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    <h3>Daily Schedule</h3>
+    <table border="1" >
+        <thead>
+            <tr>
+                <th>Time Slot</th>
+                <th>Activity</th>
+            </tr>
+        </thead>
+        <tbody >
+            <tr>
+                <td>7:00 AM to 8:00 AM</td>
+                <td>Wake up & breakfast</td>
+            </tr>
+             <tr>
+                <td >8:00 AM to 9:00 AM</td>
+                <td>commute to work</td>
+            </tr>
+             <tr>
+                <td>9:00 AM to 12:00 PM</td>
+                <td>Work session 1</td>
+            </tr>
+             <tr>
+                <td>1:00 PM to 5:00 PM</td>
+                <td>Work session 2</td>
+            </tr>
+             <tr>
+                <td>5:00 PM to 6:00 PM</td>
+                <td>Commute to home</td>
+            </tr>
+            
+        </tbody>
+    </table>
+    <h3>Cellspacing</h3>
+    <p>it increases the space between cells</p>
+    <table border="1" cellspacing="10">
+    <thead>
+        <tr>
+            <th>Header A</th>
+            <th>Header B</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Data 1.1</td>
+            <td>Data 1.2</td>
+           
+        </tr>
+        <tr>
+            <td>Data 2.1</td>
+            <td>Data 2.2</td>
+           
+        </tr>
+    </tbody>
+</table>
+<h3>cellpadding</h3>
+<p>it increases the gap between cell and content</p>
+<table border="1" cellpadding="15">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Laptop</td>
+            <td>$1200</td>
+        </tr>
+        <tr>
+            <td>Mouse</td>
+            <td>$25</td>
+        </tr>
+    </tbody>
+
+</table>
+<h3>cellspacing and cellpadding together</h3>
+<table border="1" cellspacing="10" cellpadding="15">
+    <thead>
+        <tr>
+            <th>Day</th>
+            <th>Task</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Monday</td>
+            <td>Code review</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td>Meeting prep</td>
+        </tr>
+    </tbody>
+</table>
+<h3>Colspan Example</h3>
+<table border="1">
+<thead>
+    <tr>
+        <th colspan="2">Full name</th>
+        <th>Age</th>
+        <th>City</th>
+        </tr>
+    
+</thead>
+<tbody>
+    
+    <tr>
+        <td>Jane</td>
+        <td>Smith</td>
+        <td>25</td>
+        <td>London</td>
+    </tr>
+    <tr>
+        <td>John</td>
+        <td>Doe</td>
+        <td>30</td>
+        <td>New York</td>
+    </tr>
+    <tr>
+        <td colspan="2">Michael Jordan</td>
+        <td>60</td>
+        <td>chicago</td>
+    </tr>
+    <tr>
+        <td colspan="3">Total Participant</td>
+        <td>4</td>
+    </tr>
+</tbody>
+</table>
+
+<h3>Rowspan Example</h3>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Department</th>
+            <th>Employee</th>
+            <th>Role</th>
+            <th>Status</th>
+        </tr>
+
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="3">Engineering</td>
+            <td>Alice </td>
+            <td>software engineer</td>
+            <td>active</td>
+        </tr>
+        <tr>
+            <td>bob</td>
+            <td>devops engineer</td>
+            <td>active</td>
+        </tr>
+         <tr>
+            <td>charlie</td>
+            <td>qa tester</td>
+            <td>on leave</td>
+        </tr>
+       
+         <tr>
+            <td rowspan="2">marketing</td>
+            <td>diana</td>
+            <td>marketing manager</td>
+            <td>active</td>
+        </tr>
+         <tr>
+            <td>eve</td>
+            <td>content creator</td>
+            <td>active</td>
+        </tr>
+        <tr>
+            <td>HR</td>
+            <td>Frank</td>
+            <td>HR specialist</td>
+            <td>Active</td>
+        </tr>
+
+    </tbody>
+</table>
+
+<h3>combined rowspan and colspan examples</h3>
+<table border="1">
+  
+        <tr>
+            <th colspan="4">ACADEMIC PERFORMANCE REPORT</th>
+             
+        </tr>
+        <tr>
+            <th rowspan="2">Student name</th>
+            <th colspan="2">Semister one</th>
+            <th rowspan="2">Overall Grade</th>
+             
+        </tr>
+        <tr>
+            <th>math</th>
+            <th>Science</th>
+        </tr>
+        <tr>
+            <td>Alice</td>
+            <td>A</td>
+            <td>B<SUP>+</SUP></td>
+            <td>A<SUP>-</SUP></td>
+        </tr>
+        <tr>
+            <td rowspan="2">BOB</td>
+            <td>C</td>
+            <td>B</td>
+
+            <td rowspan="2">B<SUP>-</SUP></td>
+        </tr>
+        <tr>
+            <td colspan="2">passed all subjects</td>
+        </tr>
+        <tr>
+            <td>charlie</td>
+            <td>A-</td>
+            <td>A</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td colspan="4">End of report</td>
+        </tr>
+   
+   </table>
+</body>
+</html>

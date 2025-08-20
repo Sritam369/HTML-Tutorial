@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More HTML form example</title>
+</head>
+<body>
+    <h2><ol><li>Software Training Institute Registration Form</li></ol></h2>
+    <form action="/java">
+        <fieldset>
+            <legend>Personal details</legend><br>
+            <label for="1">Full Name</label>
+            <input type="text" name="fn" id="1" required><br><br>
+            <label for="2">Email Address</label>
+            <input type="text" name="ea" id="2" required pattern="[a-zA-Z0-9]+@[a-zA-Z]+\.[a-zA-Z]{2,}"><br><br>
+            <label for="3">Phone number</label> 
+            <input type="number" name="pn" id="3" required pattern="[0-9]{10}"><br><br>
+            <label>Highest Educational Qualification:</label>
+            <select name="qualification">
+                
+                <option value="no">--select Education level--</option>
+                <option value="B.tech">B.tech</option>
+                <option value="M.tech">M.tech</option>
+                <option value="MBA">MBA</option>
+            </select><br><br>
+            <label>Employeement Status:</label><br>
+            <input type="radio" name="st" value="student" id="4" required>
+            <label for="4">Student</label><br>
+            <input type="radio" name="st" value="employed" id="5" required>
+            <label for="5">Employed</label><br>
+            <input type="radio" name="st" value="unemployed" id="6" required>
+            <label for="6">Unemployed</label><br>
+            <input type="radio" name="fg" value="self employed" id="7" required>
+            <label for="7">Self Employed</label>
+        </fieldset>
+    
+        <fieldset>
+            <legend>Course Selection</legend><br>
+             <label>Course Catagory:</label>
+             <select name="course">
+                <option value="no">--select catagory--</option>
+                <optgroup>
+                <option value="ma">M.A</option>
+                <option value="Ba">B.A</option>
+             </optgroup>
+
+             </select><br><br>
+             <label>Specific Course:</label>
+             <select name="sp course">
+                <option value="no">--First select catagory--</option>
+                <option value="ma">M.A</option></select><br><br>
+
+                <label>Course Level:</label><br>
+                <select name="course lvl">
+                <option value="no">--select level--</option>
+                <option value="ma">M.A</option>
+               </select><br><br>
+                <label>Preffered Batch Timing:</label><br>
+                <select name="timing">
+                <option value="no">--select timing--</option>
+                <option value="9am">9am</option>
+               </select>
+
+
+             
+        </fieldset>
+    
+        <fieldset>
+            <legend>Technical Background</legend><br>
+            <label>Programming Languages Known (Select all that apply):</label><br>
+            <input type="checkbox" name="pl" value="java" id="8">
+            <label for="8">Java</label><br>
+            <input type="checkbox" name="pl" value="Python" id="9">
+            <label for="9">Python</label><br>
+            <input type="checkbox" name="pl" value="js" id="10">
+            <label for="10">Java Script</label><br>
+            <input type="checkbox" name="pl" value="c#" id="11">
+            <label for="11">C#</label><br>
+            <input type="checkbox" name="pl" value="c++" id="12">
+            <label for="12">C++</label><br>
+            <input type="checkbox" name="pl" value="php" id="13">
+            <label for="13">PHP</label><br>
+            <input type="checkbox" name="pl" value="ruby" id="14">
+            <label for="14">Ruby</label><br>
+            <input type="checkbox" name="pl" value="other" id="15">
+            <label for="15">Other</label><br><br>
+            <label for="16">Years of Programming Experiene:</label>
+            <textarea name="years of exp" id="16" required></textarea><br><br>
+            <label for="17">Technical Background:</label><br>
+            <textarea name="tech bg" id="17" placeholder="Briefly describe your technical background or experience...." cols="50" rows="5" required></textarea>
+
+        </fieldset>
+   
+        <fieldset>
+            <legend>Payment Details</legend><br>
+            <label>Payment Method:</label><br>
+            <input type="radio" name="pm" value="credit card" id="18" required>
+            <label for="18">Credit Card</label><br>
+            <input type="radio" name="pm" value="debit card" id="19" required>
+            <label for="19">Debitt Card</label><br>
+            <input type="radio" name="pm" value="bank transfer" id="20" required>
+            <label for="20">Bank Transfer</label><br>
+            <input type="radio" name="pm" value="paypal" id="21" required>
+            <label for="21">PayPal</label><br><br>
+            <label>Payment Plan</label>
+            <select name="pay plan">
+                <option value="no">--Select Payment Plan--</option>
+                <option value="UPI">UPI</option>
+            </select><br><br>
+
+            <input type="checkbox" name="app" value="apply for discount" id="22" required>
+            <label for="22">Apply for Early Bird Discount(if available)</label>
+        </fieldset>
+    
+        <fieldset>
+            <legend>Additional Information</legend><br>
+            <label>How did you hear about us?</label><br>
+            <select name="how">
+                <option value="no">--Select Option--</option>
+                <option value="frn">friend</option>
+            </select><br><br>
+
+            <label for="23">What are your Learning Goals</label><br>
+            <textarea name="goals" id="23" placeholder="Describe what you hope to achieve through this training..." cols="50" rows="7" ></textarea>
+            <br><br>
+            <input type="checkbox" name="sub" value="sub to newsletter" id="24">
+            <label for="24"> Subscribe to our Newsletter for updates on new courses and offeers</label><br><br>
+            <input type="checkbox" name="terms" value="t&c" id="25" required>
+            <label for="25">I agree to the Terms &&; Conditions</label>
+        </fieldset><br>
+        <button>Register</button>
+    <button>Clear Form</button>
+    </form><br>
+    
+</body>
+</html>
